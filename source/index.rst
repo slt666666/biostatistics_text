@@ -31,7 +31,7 @@ Rでの実習には.ipynbファイルをGoogle Colaboratoryで開いて行いま
    notebooks/chapter5
    notebooks/chapter6
    notebooks/chapter7
-   .. notebooks/chapter8
+   notebooks/chapter8
    .. notebooks/chapter9
    .. notebooks/chapter10
    .. notebooks/chapter11
