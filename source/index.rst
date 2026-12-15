@@ -32,7 +32,7 @@ Rでの実習には.ipynbファイルをGoogle Colaboratoryで開いて行いま
    notebooks/chapter6
    notebooks/chapter7
    notebooks/chapter8
-   .. notebooks/chapter9
+   notebooks/chapter9
    .. notebooks/chapter10
    .. notebooks/chapter11
    
@@ -40,6 +40,19 @@ Rでの実習には.ipynbファイルをGoogle Colaboratoryで開いて行いま
 講義の進行に応じて随時ページを追加していきます。
 
 `Q&Aのページ <https://colab.research.google.com/github/slt666666/biostatistics_text/blob/main/source/_static/colab_notebook/QA_2026.ipynb>`_
+
+
+課題のページ
+^^^^^^^^^^^^^^^^^
+`2章の課題 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter2_homework.ipynb>`_
+`3章の課題 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter3_homework.ipynb>`_
+`4章の課題 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter4_homework.ipynb>`_
+`5章の課題 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter5_homework.ipynb>`_
+`6章の課題1 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter6_homework1.ipynb>`_
+`6章の課題2 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter6_homework2.ipynb>`_
+`6章の課題3 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter6_homework3.ipynb>`_
+`7章の課題 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter7_homework.ipynb>`_
+`8章の課題 <https://colab.research.google.com/github/slt666666/biostatistics_text_wed/blob/main/source/_static/colab_notebook/chapter8_homework.ipynb>`_
 
 推奨ブラウザ環境
 ^^^^^^^^^^^^^^^^^
